@@ -49,6 +49,8 @@ body {
 }
 
 .kontainer {
+    margin-top: 60px;
+    border: 20px solid #5c0000ff;
     background-color: #2a850eff;
     width: 800px;
     margin: auto;
@@ -97,22 +99,50 @@ main {
         margin-top: 15px;
     }
 
+    table {
+        tr {
+            th {}
+
+            td {}
+        }
+    }
+
 
     figure {
-        width: 400px;
-        padding: 20px;
-        background-color: 27a300ff;
-        margin: auto;
-        text-align: center;
+    width: 400px;
+    padding: 20px;
+    background-color: var(--bright-fern);
+    margin: 20px auto;
+    text-align: center;
 
-        img {
-            width: 300px;
-            border: 7px;
-            border-radius: 10px;
-            box-shadow: 0 10px 20px rgb(0, 0, 0, 0.6);
-            margin: 20px auto;
-            display: block;
-        }
+    img {
+        width: 300px;
+        border-radius: 10px;
+        box-shadow: 0 10px 20px rgb(0, 0, 0, 0.6);
+        margin: 20px auto;
+        display: block;
+    }
+
+    img.julbelysning {
+        border: 6px solid transparent; /* Osynlig ram från början så bilden inte hoppar */
+        border-radius: 8px;
+        transition: border-color 0.3s ease; /* Mjuk övergång när musen lämnar bilden */
+    }
+
+    img.julbelysning:hover {
+        animation: regnbagsblink 1s infinite alternate;
+    }
+}
+
+@keyframes regnbagsblink {
+    0%   { border-color: #ff0055; } /* Röd/Rosa */
+    25%  { border-color: #ffcc00; } /* Gul */
+    50%  { border-color: #00ff66; } /* Grön */
+    75%  { border-color: #00ccff; } /* Blå */
+    100% { border-color: #9900ff; } /* Lila */
+}
+
+        /* Lila */
 
     }
 
@@ -123,7 +153,9 @@ main {
         color: rgb(0, 0, 0);
         background-color: rgba(5, 107, 4, 0.649);
     }
-    th,td{
+
+    th,
+    td {
         padding: 12px;
         border-bottom: 1px solid rgb(79, 6, 6);
         text-align: left;
